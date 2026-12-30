@@ -1,41 +1,61 @@
+.paper-box-image > div:not(.ba-card) {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+}
+
+.paper-box-image > div:not(.ba-card) > img {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  height: 230px;
+  object-fit: cover;
+  border: 1px solid #e4e9f0;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(20, 40, 80, 0.08);
+  background: #fff;
+}
+
+.paper-box-image .badge {
+  z-index: 8;
+}
+
 .ba-card {
   position: relative;
-  width: fit-content;
+  width: 100%;
   max-width: 400px;
-  margin: 0 auto;
+  margin: 0;
+  overflow: visible;
 }
 
 .ba-card .badge {
-  z-index: 6;
+  z-index: 8;
+  pointer-events: none;
 }
 
 .paper-box-image .ba-card img {
   max-width: none;
+  border: 0;
+  border-radius: 0;
   box-shadow: none;
 }
 
 .ba-stage {
-  --pos: 50%;
+  --pos: 10%;
   position: relative;
+  z-index: 1;
   overflow: hidden;
-  width: auto;
-  max-width: 100%;
-  height: 340px;
-  margin: 0 auto;
+  width: 100%;
+  max-width: 400px;
+  height: 230px;
+  margin: 0;
   background: #111;
-  box-shadow: 3px 3px 6px #888;
-  touch-action: pan-y;
+  border: 1px solid #e4e9f0;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(20, 40, 80, 0.08);
+  cursor: default;
+  pointer-events: none;
   user-select: none;
-  cursor: ew-resize;
-}
-
-.ba-stage:focus {
-  outline: none;
-}
-
-.ba-stage:focus-visible {
-  outline: 2px solid #00369f;
-  outline-offset: 2px;
 }
 
 .ba-stage img {
@@ -49,8 +69,25 @@
 .ba-before {
   position: relative;
   z-index: 0;
-  width: auto;
+  width: 100%;
   height: 100%;
+}
+
+.ba-card-petal .ba-stage img {
+  object-position: 50% 58%;
+}
+
+.ba-card-face .ba-stage img {
+  object-position: 50% 42%;
+}
+
+.ba-card-manga .ba-stage img {
+  object-position: 50% 28%;
+}
+
+.ba-card-smooth .ba-stage img,
+.ba-card-decouple .ba-stage img {
+  object-position: 50% 40%;
 }
 
 .ba-after {
@@ -73,39 +110,16 @@
   pointer-events: none;
 }
 
-.ba-handle {
+.ba-marker {
   position: absolute;
   top: 50%;
   left: 50%;
-  width: 28px;
-  height: 28px;
-  margin: -14px 0 0 -14px;
-  border: 2px solid #fff;
+  width: 8px;
+  height: 8px;
+  margin: -4px 0 0 -4px;
   border-radius: 50%;
-  background: rgba(0, 54, 159, 0.92);
-  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
-}
-
-.ba-handle::before,
-.ba-handle::after {
-  content: "";
-  position: absolute;
-  top: 50%;
-  width: 0;
-  height: 0;
-  margin-top: -4px;
-  border-top: 4px solid transparent;
-  border-bottom: 4px solid transparent;
-}
-
-.ba-handle::before {
-  left: 5px;
-  border-right: 5px solid #fff;
-}
-
-.ba-handle::after {
-  right: 5px;
-  border-left: 5px solid #fff;
+  background: #fff;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.28);
 }
 
 .ba-label {
@@ -126,17 +140,9 @@
 .ba-label-left { left: 8px; }
 .ba-label-right { right: 8px; }
 
-.ba-range {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  margin: 0;
-  opacity: 0;
-  pointer-events: none;
-}
-
 .ba-ref {
-  margin-top: 6px;
+  width: 100%;
+  margin-top: 8px;
 }
 
 .ba-ref-label,
@@ -153,16 +159,19 @@
 .ba-ref img {
   display: block;
   width: 100%;
-  height: 42px;
+  height: 56px;
   object-fit: cover;
-  object-position: center 62%;
-  box-shadow: 2px 2px 4px #aaa;
+  object-position: center 68%;
+  border: 1px solid #e4e9f0;
+  border-radius: 4px;
+  box-shadow: 0 1px 3px rgba(20, 40, 80, 0.08);
 }
 
 .ba-refs {
   display: flex;
   gap: 4px;
-  margin-top: 6px;
+  width: 100%;
+  margin-top: 8px;
 }
 
 .ba-refs img {
@@ -170,7 +179,9 @@
   height: auto;
   aspect-ratio: 1;
   object-fit: cover;
-  box-shadow: 1px 1px 3px #aaa;
+  border: 1px solid #e4e9f0;
+  border-radius: 4px;
+  box-shadow: 0 1px 3px rgba(20, 40, 80, 0.08);
 }
 
 .ba-refs img.is-hq {
@@ -179,7 +190,14 @@
 }
 
 @media (max-width: 767px) {
-  .ba-card { max-width: 360px; }
-  .ba-stage { height: 300px; }
-  .ba-handle { width: 32px; height: 32px; margin: -16px 0 0 -16px; }
+  .ba-card {
+    max-width: 400px;
+    margin: 0;
+  }
+  .ba-stage { height: 220px; }
+  .paper-box-image > div:not(.ba-card) > img { height: 220px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ba-stage { --pos: 50%; }
 }
