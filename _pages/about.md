@@ -19,13 +19,13 @@ redirect_from:
 
 I am a Lead Researcher and Team Manager in the vivo BlueImage Lab. Our group is the core algorithm team responsible for advancing the photographic quality in the flagship smartphones with the cutting-edge technologies (3D, AIGC, etc).
 
-I was a Senior Researcher in the Visual Computing Center of Tencent AI Lab between 2021 to 2023.
+I was a Senior Researcher in the Visual Computing Center of Tencent AI Lab from 2021 to 2023.
 
-I was a Postdoctoral Researcher in Stanford University supervised by <a href="https://geometry.stanford.edu/member/guibas/"> Prof. Leonidas Guibas</a> between 2019 to 2021.
+I was a Postdoctoral Researcher in Stanford University supervised by <a href="https://geometry.stanford.edu/member/guibas/"> Prof. Leonidas Guibas</a> from 2019 to 2021.
 
 I obtained my PhD degree in the  <a href="http://www.cs.sdu.edu.cn/">Computer Science and Technology School</a> of <a href="http://www.sdu.edu.cn/">Shandong University</a> at 2019. I was supervised by <a href="http://www.cs.sdu.edu.cn/~baoquan/"> Prof. Baoquan Chen</a>.
 
-My research focus lies in computational photography and Embodied AI.  I have published 40+ papers <a href='https://scholar.google.com/citations?user=2cY2zwUAAAAJ&hl=en'><img src="https://img.shields.io/endpoint?logo=Google%20Scholar&url=https%3A%2F%2Fraw.githubusercontent.com%2Ffqnchina%2Ffqnchina.github.io%2Fgoogle-scholar-stats%2Fgs_data_shieldsio.json%3Fv%3D20261028&labelColor=f6f6f6&color=00369f&style=flat&label=citations"></a> at the top international conferences such as SIGGRAPH, CVPR, ICCV, including 10+ oral papers.
+My research focus lies in computational photography and Embodied AI.  I have published 40+ papers <a href='https://scholar.google.com/citations?user=2cY2zwUAAAAJ&hl=en'><img loading="lazy" decoding="async" src="https://img.shields.io/endpoint?logo=Google%20Scholar&url=https%3A%2F%2Fraw.githubusercontent.com%2Ffqnchina%2Ffqnchina.github.io%2Fgoogle-scholar-stats%2Fgs_data_shieldsio.json%3Fv%3D20261028&labelColor=f6f6f6&color=00369f&style=flat&label=citations"></a> at the top international conferences such as SIGGRAPH, CVPR, ICCV, including 10+ oral papers.
 
 <p class="internship-note">👩‍🎓🧑‍🎓 <strong>Internship at vivo.</strong> If you are interested in the research internship on computational photography, 3DV and Embodied AI, feel free to drop me an email.</p>
 
@@ -54,7 +54,7 @@ My research focus lies in computational photography and Embodied AI.  I have pub
 
 # 📝 Selected Publications
 
-<p class="equal-note"><strong>Equal contribution</strong><sup class="equal-star" title="Equal contribution">⋆</sup></p>
+<p class="equal-note"><strong>Equal contribution</strong><sup class="equal-star" title="Equal contribution">*</sup></p>
 
 <div class="pub-tabs" role="tablist" aria-label="Publication groups">
   <button type="button" class="pub-tab is-active" role="tab" id="tab-computational-photography" aria-controls="panel-computational-photography" aria-selected="true" tabindex="0">Computational photography</button>
@@ -65,11 +65,11 @@ My research focus lies in computational photography and Embodied AI.  I have pub
 
 ## 🧑‍🎨 Computational photography
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027 </div><img src='./images/compare/hifipix_detail.webp' alt="Low-quality input beside LucidFlux and HiFiPix, with zoomed leaf details" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027 </div><img loading="lazy" decoding="async" src='./images/compare/hifipix_detail.webp' alt="Low-quality input beside LucidFlux and HiFiPix, with zoomed leaf details" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 [HiFiPix: Bringing High-Fidelity Real-World Super-Resolution Back to Pixel Space](https://arxiv.org/abs/2610.35515)
 
-Wenjie Li\*, Du Chen\*, Hui Wang, Linlong Fan, Youwei Lv, Zeyi Chen, Zehan Chen, Jinwei Chen, Heng Guo, Zhanyu Ma, <strong>Qingnan Fan</strong>.
+Wenjie Li\*, Du Chen\*, Hui Wang, Linlong Fan, Youwei Lyu, Zeyi Chen, Zehan Chen, Jinwei Chen, Heng Guo, Zhanyu Ma, <strong>Qingnan Fan</strong>.
 
 <a href="https://arxiv.org/abs/2610.35515" target="_blank">arXiv</a>
 /
@@ -80,7 +80,7 @@ Wenjie Li\*, Du Chen\*, Hui Wang, Linlong Fan, Youwei Lv, Zeyi Chen, Zehan Chen,
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2026 </div><img src='./images/compare/petal_side_by_side.webp' alt="Content photograph beside the PETAL result, with the style reference below" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2026 </div><img loading="lazy" decoding="async" src='./images/compare/petal_side_by_side.webp' alt="Content photograph beside the PETAL result, with the style reference below" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 [Enlightening Photographic Style Transfer with a Self-Supervised Photographic Embedding](https://link.springer.com/chapter/10.1007/978-3-032-37490-5_2)
 
@@ -97,7 +97,7 @@ Chengxuan Zhu\*, Jiacong Fang\*, Shuchen Weng, Youwei Lyu, Jiajun Tang, <strong>
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2026 </div><img src='./images/compare/idprefer_side_by_side.webp' alt="Degraded input face beside the ID-PreFeR restoration, with one HQ and four LQ reference photos below" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2026 </div><img loading="lazy" decoding="async" src='./images/compare/idprefer_side_by_side.webp' alt="Degraded input face beside the ID-PreFeR restoration, with one HQ and four LQ reference photos below" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 [ID-PreFeR: ID-Preserving Face Restoration with Mixed Data Quality](https://id-prefer.pages.dev/main_ECCV_26__ID_PreFeR.pdf)
 
@@ -112,7 +112,7 @@ Chengxuan Zhu, Yuchen Hong, Qi Zhang, Bingtao Fu, Jinxiu Liang, Jinwei Chen, Hua
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div style="width:100%;max-width:400px"><div class="badge">SIGGRAPH 2026 </div><div style="display:flex;align-items:center;gap:4px;width:100%;padding:3px;border:1px solid #e4e9f0;border-radius:6px;box-shadow:0 1px 4px rgba(20,40,80,0.08);background:#fff;box-sizing:border-box"><img src="./images/compare/veraretouch_left.webp" alt="VeraRetouch Auto, Style, and Param comparisons" style="display:block;width:68%;max-width:none;height:auto;border:0;border-radius:0;box-shadow:none;object-fit:contain;background:#fff"><video src="./images/compare/veraretouch_auto.mp4" autoplay muted loop playsinline preload="auto" aria-label="VeraRetouch Auto mode demo" style="display:block;width:32%;height:auto;border:0;border-radius:10px;background:#fff"></video></div></div></div>
+<div class='paper-box'><div class='paper-box-image'><div style="width:100%;max-width:400px"><div class="badge">SIGGRAPH 2026 </div><div style="display:flex;align-items:center;gap:4px;width:100%;padding:3px;border:1px solid #e4e9f0;border-radius:6px;box-shadow:0 1px 4px rgba(20,40,80,0.08);background:#fff;box-sizing:border-box"><img loading="lazy" decoding="async" src="./images/compare/veraretouch_left.webp" alt="VeraRetouch Auto, Style, and Param comparisons" style="display:block;width:68%;max-width:none;height:auto;border:0;border-radius:0;box-shadow:none;object-fit:contain;background:#fff"><video src="./images/compare/veraretouch_auto.mp4" poster="./images/compare/veraretouch_auto_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="VeraRetouch Auto mode demo" style="display:block;width:32%;height:auto;border:0;border-radius:10px;background:#fff"></video></div></div></div>
 <div class='paper-box-text' markdown="1">
 [VeraRetouch: A Lightweight Fully Differentiable Framework for Multi-Task Reasoning Photo Retouching](./QingnanFan_files/VeraRetouch.pdf)
 
@@ -129,7 +129,7 @@ Yihong Guo, Youwei Lyu, Jiajun Tang, Yizhuo Zhou, Hongliang Wang, Jinwei Chen, C
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div style="width:100%"><div class="badge">ICLR 2026 </div><video src="./images/compare/livemoments_teaser.mp4" autoplay muted loop playsinline preload="auto" aria-label="LiveMoments project teaser: reselected Live Photo frames and restoration" style="display:block;width:100%;max-width:400px;height:auto;border:1px solid #e4e9f0;border-radius:6px;box-shadow:0 1px 4px rgba(20,40,80,0.08);background:#fff;"></video></div></div>
+<div class='paper-box'><div class='paper-box-image'><div style="width:100%"><div class="badge">ICLR 2026 </div><video src="./images/compare/livemoments_teaser.mp4" poster="./images/compare/livemoments_teaser_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="LiveMoments project teaser: reselected Live Photo frames and restoration" style="display:block;width:100%;max-width:400px;height:auto;border:1px solid #e4e9f0;border-radius:6px;box-shadow:0 1px 4px rgba(20,40,80,0.08);background:#fff;"></video></div></div>
 <div class='paper-box-text' markdown="1">
 [LiveMoments: Reselected Key Photo Restoration in Live Photos via Reference-guided Diffusion](./QingnanFan_files/iclr_2026.pdf)
 
@@ -146,7 +146,7 @@ Clara Xue*, <a href="https://scholar.google.com/citations?user=Dt5LAqcAAAAJ&hl=e
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICCV 2025 </div><img src='./QingnanFan_files/iccv_2025.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICCV 2025 </div><img loading="lazy" decoding="async" src='./QingnanFan_files/iccv_2025.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 [BokehDiff: Neural Lens Blur with One-Step Diffusion](./QingnanFan_files/iccv_2025.pdf)
 
@@ -163,7 +163,7 @@ press: <a href="https://www.youtube.com/watch?v=kay87MWCY9U" target="_blank">Dro
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2025 </div><img src='./QingnanFan_files/cvpr_2025_tsd.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2025 </div><img loading="lazy" decoding="async" src='./QingnanFan_files/cvpr_2025_tsd.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 [TSD-SR: One-Step Diffusion with Target Score Distillation for Real-World Image Super-Resolution](./QingnanFan_files/cvpr_2025_tsd.pdf)
 
@@ -178,7 +178,7 @@ Linwei Dong*, <strong>Qingnan Fan*</strong>, Yihong Guo, Zhonghao Wang, Qi Zhang
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2025 </div><img src='./QingnanFan_files/nips_2025.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2025 </div><img loading="lazy" decoding="async" src='./QingnanFan_files/nips_2025.webp' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 [Text-Aware Real-World Image Super-Resolution via Diffusion Model with Joint Segmentation Decoders](./QingnanFan_files/nips_2025.pdf)
 
@@ -193,7 +193,7 @@ Qiming Hu, Linlong Fan, Yiyan Luo, Yuhang Yu, Xiaojie Guo, <strong>Qingnan Fan</
 </div>
 </div>
 
-<!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">MM 2025 (Oral) </div><img src='./QingnanFan_files/mm_2025.png' alt="sym" width="100%"></div></div>
+<!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">MM 2025 (Oral) </div><img loading="lazy" decoding="async" src='./QingnanFan_files/mm_2025.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 [AuthFace: Towards Authentic Blind Face Restoration with Face-oriented Generative Diffusion Prior](./QingnanFan_files/mm_2025.pdf)
 
@@ -208,7 +208,7 @@ Guoqiang Liang, <strong>Qingnan Fan</strong>, Bingtao Fu, Jinwei Chen, Hong Gu, 
 </div>
 </div> -->
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2021 </div><img src='./QingnanFan_files/cvpr21_manga_thumbnailv2.webp'  alt="sym" width="375"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2021 </div><img loading="lazy" decoding="async" src='./QingnanFan_files/cvpr21_manga_thumbnailv2.webp'  alt="sym" width="375"></div></div>
 <div class='paper-box-text' markdown="1">
 [Generating Manga from Illustrations via Mimicking Manga Creation Workflow](https://www.dropbox.com/s/33mbcwfv3e4n1v7/cvpr21_manga.pdf?dl=0)
 
@@ -244,7 +244,7 @@ ChunPing Liu.
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">SIGGRAPH Asia & TOG 2018 </div><img src='./QingnanFan_files/siga18_thumbnail.webp'  alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">SIGGRAPH Asia & TOG 2018 </div><img loading="lazy" decoding="async" src='./QingnanFan_files/siga18_thumbnail.webp'  alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 [Image Smoothing via Unsupervised Learning](./QingnanFan_files/siggraph_asia_2018.pdf)
 
@@ -264,7 +264,7 @@ ChunPing Liu.
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2018 (Oral) </div><img src='./QingnanFan_files/cvpr18_thumbnail_v2.png'  alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2018 (Oral) </div><img loading="lazy" decoding="async" src='./QingnanFan_files/cvpr18_thumbnail_v2.png'  alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 [Revisiting Deep Intrinsic Image Decompositions](./QingnanFan_files/cvpr_2018.pdf)
 
@@ -287,7 +287,7 @@ ChunPing Liu.
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICCV 2017 </div><img src='./QingnanFan_files/iccv_2017.png'  alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICCV 2017 </div><img loading="lazy" decoding="async" src='./QingnanFan_files/iccv_2017.png'  alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 [A Generic Deep Architecture for Single Image Reflection Removal and Image Smoothing](./QingnanFan_files/iccv_2017.pdf)
 
@@ -306,7 +306,7 @@ ChunPing Liu.
 <a href="./QingnanFan_files/iccv_2017_poster.pdf">poster</a>
 / 
 <a href="./QingnanFan_files/iccv_2017.bib">bibtex</a>
-- An advanced deep architecture for low-level vision tasks; A novel reflection image synthesis approach which enables outstanding generalization ability to real images with trained newtork.
+- An advanced deep architecture for low-level vision tasks; A novel reflection image synthesis approach which enables outstanding generalization ability to real images with trained network.
 </div>
 </div>
 
@@ -315,7 +315,7 @@ ChunPing Liu.
 [JumpCut: Non-Successive Mask Transfer and Interpolation for Video Cutout](https://www.dropbox.com/s/q2xvrag0g5l8wii/%5B2015%5D%5Bsiggraph_asia%5DJumpCut%20Non-Successive%20Mask%20Transfer%20and%20Interpolation%20for%20Video%20Cutout.pdf?dl=0)
 
 <strong>Qingnan Fan</strong>,
-<a href="http://vr.sdu.edu.cn/~zf/">Fan Zhong</a>,
+<a href="https://cvfzhong.github.io/">Fan Zhong</a>,
 <a href="http://www.cs.huji.ac.il/~danix/">Dani Lischinski</a>,
 <a href="http://www.math.tau.ac.il/~dcor/">Daniel Cohen-Or</a>,
 <a href="http://www.cs.sdu.edu.cn/~baoquan/">Baoquan Chen</a>.
@@ -341,7 +341,7 @@ ChunPing Liu.
 
 ## 📚 Embodied AI
 
-<div class='paper-box'><div class='paper-box-image'><div style="width:100%"><div class="badge">ECCV 2026 </div><video src="./images/compare/wildsplat_teaser.mp4" autoplay muted loop playsinline preload="auto" aria-label="WildSplat novel-view fly-through of an in-the-wild stone arch" style="display:block;width:100%;max-width:400px;height:auto;border:1px solid #e4e9f0;border-radius:6px;box-shadow:0 1px 4px rgba(20,40,80,0.08);background:#fff;"></video></div></div>
+<div class='paper-box'><div class='paper-box-image'><div style="width:100%"><div class="badge">ECCV 2026 </div><video data-src="./images/compare/wildsplat_teaser.mp4" poster="./images/compare/wildsplat_teaser_poster.jpg" autoplay muted loop playsinline preload="none" aria-label="WildSplat novel-view fly-through of an in-the-wild stone arch" style="display:block;width:100%;max-width:400px;height:auto;border:1px solid #e4e9f0;border-radius:6px;box-shadow:0 1px 4px rgba(20,40,80,0.08);background:#fff;"></video></div></div>
 <div class='paper-box-text' markdown="1">
 [WildSplat: Feedforward Gaussian Splatting from Unposed In-the-Wild Images](https://arxiv.org/pdf/2607.05347)
 
@@ -358,7 +358,7 @@ Xiyu Zhang\*, Jingyu Zhuang\*, Hongjia Zhai, Zizheng Yan, Jinwei Chen, Guofeng Z
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div style="width:100%"><div class="badge">ICML 2026 </div><video src="./images/compare/gsfixer_teaser.mp4" autoplay muted loop playsinline preload="auto" aria-label="GSFixer restored novel-view fly-through" style="display:block;width:100%;max-width:400px;height:auto;border:1px solid #e4e9f0;border-radius:6px;box-shadow:0 1px 4px rgba(20,40,80,0.08);background:#fff;"></video></div></div>
+<div class='paper-box'><div class='paper-box-image'><div style="width:100%"><div class="badge">ICML 2026 </div><video data-src="./images/compare/gsfixer_teaser.mp4" poster="./images/compare/gsfixer_teaser_poster.jpg" autoplay muted loop playsinline preload="none" aria-label="GSFixer restored novel-view fly-through" style="display:block;width:100%;max-width:400px;height:auto;border:1px solid #e4e9f0;border-radius:6px;box-shadow:0 1px 4px rgba(20,40,80,0.08);background:#fff;"></video></div></div>
 <div class='paper-box-text' markdown="1">
 [GSFixer: Improving 3D Gaussian Splatting with Reference-Guided Video Diffusion Priors](https://arxiv.org/pdf/2508.09667)
 
@@ -377,14 +377,14 @@ Xingyilang Yin\*, Qi Zhang\*, Jiahao Chang, Ying Feng, <strong>Qingnan Fan</stro
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2025 (Highlight)</div><video src="./QingnanFan_files/cvpr_2025.mp4" poster="./QingnanFan_files/cvpr_2025_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="SLAM3R dense reconstruction" width="100%"></video></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2025 (Highlight)</div><video data-src="./QingnanFan_files/cvpr_2025.mp4" poster="./QingnanFan_files/cvpr_2025_poster.jpg" autoplay muted loop playsinline preload="none" aria-label="SLAM3R dense reconstruction" width="100%"></video></div></div>
 <div class='paper-box-text' markdown="1">
 [SLAM3R: Real-Time Dense Scene Reconstruction from Monocular RGB Videos](./QingnanFan_files/cvpr_2025.pdf)
 
 Yuzheng Liu*,
 <a href="https://scholar.google.com/citations?user=vtZMhssAAAAJ&hl=en/">Siyan Dong*</a>, 
 <a href="https://ffrivera0.github.io/">Shuzhe Wang</a>, 
-<a href="https://yd-yin.github.io/">Yingda Yin</a>, 
+<a href="https://github.com/yd-yin">Yingda Yin</a>, 
 <a href="https://yanchaoyang.github.io/">Yanchao Yang</a>, 
 <strong>Qingnan Fan</strong>, 
 <a href="https://cfcs.pku.edu.cn/baoquan/">Baoquan Chen</a>.
@@ -400,7 +400,7 @@ Yuzheng Liu*,
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2025</div><img src='./QingnanFan_files/cvpr_2025_reloc3r.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2025</div><img loading="lazy" decoding="async" data-src='./QingnanFan_files/cvpr_2025_reloc3r.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 [Reloc3r: Large-Scale Training of Relative Camera Pose Regression for Generalizable, Fast, and Accurate Visual Localization](./QingnanFan_files/cvpr_2025_reloc3r.pdf)
 
@@ -424,7 +424,7 @@ Lulu Cai,
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">SIGGRAPH Asia & TOG 2023</div><video src="./QingnanFan_files/siga_2023_activity_small.mp4" poster="./QingnanFan_files/siga_2023_activity_small_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Scene-aware activity program generation" width="100%"></video></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">SIGGRAPH Asia & TOG 2023</div><video data-src="./QingnanFan_files/siga_2023_activity_small.mp4" poster="./QingnanFan_files/siga_2023_activity_small_poster.jpg" autoplay muted loop playsinline preload="none" aria-label="Scene-aware activity program generation" width="100%"></video></div></div>
 <div class='paper-box-text' markdown="1">
 [Scene-aware Activity Program Generation with Language Guidance](./QingnanFan_files/sigatog_2023.pdf)
 
@@ -444,14 +444,14 @@ Zejia Su,
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">SIGGRAPH Asia 2023</div><video src="./QingnanFan_files/siga_2023_ease.mp4" poster="./QingnanFan_files/siga_2023_ease_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="C·ASE physics-based character skills" width="100%"></video></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">SIGGRAPH Asia 2023</div><video data-src="./QingnanFan_files/siga_2023_ease.mp4" poster="./QingnanFan_files/siga_2023_ease_poster.jpg" autoplay muted loop playsinline preload="none" aria-label="C·ASE physics-based character skills" width="100%"></video></div></div>
 <div class='paper-box-text' markdown="1">
 [C·ASE: Learning Conditional Adversarial Skill Embeddings for Physics-based Characters](./QingnanFan_files/siga_2023.pdf)
 
 <a href="https://frank-zy-dou.github.io/">Zhiyang Dou</a>,
 <a href="https://xuelin-chen.github.io/">Xuelin Chen</a>, 
 <strong>Qingnan Fan</strong>, 
-<a href="https://homepages.inf.ed.ac.uk/tkomura/">Taku Komura</a>, 
+<a href="https://i.cs.hku.hk/~taku/">Taku Komura</a>, 
 <a href="https://engineering.tamu.edu/cse/profiles/Wang-Wenping.html">Wenping Wang</a>.
   
 <a href="http://arxiv.org/abs/2309.11351" target="_blank">arXiv</a>
@@ -465,7 +465,7 @@ Zejia Su,
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2023</div><video src="./QingnanFan_files/iclr_2023.mp4" poster="./QingnanFan_files/iclr_2023_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="DualAfford dual-gripper manipulation" width="100%"></video></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2023</div><video data-src="./QingnanFan_files/iclr_2023.mp4" poster="./QingnanFan_files/iclr_2023_poster.jpg" autoplay muted loop playsinline preload="none" aria-label="DualAfford dual-gripper manipulation" width="100%"></video></div></div>
 <div class='paper-box-text' markdown="1">
 [DualAfford: Learning Collaborative Visual Affordance for Dual-gripper Object Manipulation](./QingnanFan_files/iclr_2023.pdf)
   
@@ -488,7 +488,7 @@ Yourong Zhang,
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2023</div><video src="./QingnanFan_files/cvpr_2023.mp4" poster="./QingnanFan_files/cvpr_2023_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="3D-aware object goal navigation" width="100%"></video></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2023</div><video data-src="./QingnanFan_files/cvpr_2023.mp4" poster="./QingnanFan_files/cvpr_2023_poster.jpg" autoplay muted loop playsinline preload="none" aria-label="3D-aware object goal navigation" width="100%"></video></div></div>
 <div class='paper-box-text' markdown="1">
 [3D-Aware Object Goal Navigation via Simultaneous Exploration and Identification](./QingnanFan_files/cvpr_2023.pdf)
   
@@ -509,7 +509,7 @@ Yourong Zhang,
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2022</div><video src="./QingnanFan_files/vat_mart.mp4" poster="./QingnanFan_files/vat_mart_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="VAT-Mart articulated object manipulation" width="100%"></video></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2022</div><video data-src="./QingnanFan_files/vat_mart.mp4" poster="./QingnanFan_files/vat_mart_poster.jpg" autoplay muted loop playsinline preload="none" aria-label="VAT-Mart articulated object manipulation" width="100%"></video></div></div>
 <div class='paper-box-text' markdown="1">
 [VAT-Mart: Learning Visual Action Trajectory Proposals for Manipulating 3D ARTiculated Objects](./QingnanFan_files/iclr_2022.pdf)
   
@@ -517,7 +517,7 @@ Yourong Zhang,
 <a href="https://www.researchgate.net/profile/Yan-Zhao-182" target="_blank">Yan Zhao*</a>,
 <a href="https://cs.stanford.edu/~kaichun/">Kaichun Mo*</a>, 
 <a href="https://guozz.cn/" target='_blank'>Zizheng Guo</a>,
-<a href="https://github.com/galaxy-qazzz" target='_blank'>Yian Wang</a>,
+<a href="https://wangyian-me.github.io/" target='_blank'>Yian Wang</a>,
 <a href="https://tianhaowuhz.github.io/" target="_blank">Tianhao Wu</a>,
 <strong>Qingnan Fan</strong>, 
 <a href="https://xuelin-chen.github.io/" target='_blank'>Xuelin Chen</a>,
@@ -538,7 +538,7 @@ Yourong Zhang,
 </div>
 </div>
 
-<!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2022 (Oral)</div><img src='./QingnanFan_files/cvpr22_adela_v2.png' alt="sym" width="100%"></div></div>
+<!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2022 (Oral)</div><img loading="lazy" decoding="async" data-src='./QingnanFan_files/cvpr22_adela_v2.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 [ADeLA: Automatic Dense Labeling with Attention for Viewpoint Shift in Semantic Segmentation](./QingnanFan_files/cvpr_2022_adela.pdf)
   
@@ -560,11 +560,11 @@ Hanxiang Ren*,
 </div>
 </div> -->
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2022</div><video src="./QingnanFan_files/eccv_2022_AdaAfford.mp4" poster="./QingnanFan_files/eccv_2022_AdaAfford_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="AdaAfford manipulation" width="100%"></video></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2022</div><video data-src="./QingnanFan_files/eccv_2022_AdaAfford.mp4" poster="./QingnanFan_files/eccv_2022_AdaAfford_poster.jpg" autoplay muted loop playsinline preload="none" aria-label="AdaAfford manipulation" width="100%"></video></div></div>
 <div class='paper-box-text' markdown="1">
 [AdaAfford: Learning to Adapt Manipulation Affordance for 3D Articulated Objects via Few-shot Interactions](./QingnanFan_files/eccv_2022_AdaAfford.pdf)
   
-<a href="https://github.com/galaxy-qazzz">Yian Wang*</a>, 
+<a href="https://wangyian-me.github.io/">Yian Wang*</a>, 
 <a href="https://warshallrho.github.io/" target="_blank">Ruihai Wu*</a>,
 <a href="https://cs.stanford.edu/~kaichun/">Kaichun Mo*</a>, 
 Jiaqi Ke,
@@ -585,17 +585,17 @@ Jiaqi Ke,
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2022</div><video src="./QingnanFan_files/eccv_2022_localization.mp4" poster="./QingnanFan_files/eccv_2022_localization_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Active camera localization" width="100%"></video></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2022</div><video data-src="./QingnanFan_files/eccv_2022_localization.mp4" poster="./QingnanFan_files/eccv_2022_localization_poster.jpg" autoplay muted loop playsinline preload="none" aria-label="Active camera localization" width="100%"></video></div></div>
 <div class='paper-box-text' markdown="1">
 [Towards Accurate Active Camera Localization](./QingnanFan_files/eccv_2022_localization.pdf)
   
 Qihang Fang*, 
-<a href="https://yd-yin.github.io/">Yingda Yin*</a>, 
+<a href="https://github.com/yd-yin">Yingda Yin*</a>, 
 <strong>Qingnan Fan</strong>, 
 <a href="https://fxia22.github.io/">Fei Xia</a>,
 <a href="https://scholar.google.com/citations?user=vtZMhssAAAAJ&hl=en/">Siyan Dong</a>, 
 Sheng Wang,
-<a href="https://juewang725.github.io/">Jue Wang</a>,
+<a href="https://github.com/juewang725">Jue Wang</a>,
 <a href="http://geometry.stanford.edu/member/guibas/index.html" target="_blank">Leonidas Guibas</a>,
 <a href="https://cfcs.pku.edu.cn/baoquan/">Baoquan Chen</a>.
   
@@ -612,7 +612,7 @@ Sheng Wang,
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2022</div><video src="./QingnanFan_files/cvpr22_mapping_thumb.mp4" poster="./QingnanFan_files/cvpr22_mapping_thumb_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Multi-robot active mapping" width="100%"></video></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2022</div><video data-src="./QingnanFan_files/cvpr22_mapping_thumb.mp4" poster="./QingnanFan_files/cvpr22_mapping_thumb_poster.jpg" autoplay muted loop playsinline preload="none" aria-label="Multi-robot active mapping" width="100%"></video></div></div>
 <div class='paper-box-text' markdown="1">
 [Multi-Robot Active Mapping via Neural Bipartite Graph Matching](./QingnanFan_files/cvpr_2022_mapping.pdf)
   
@@ -622,7 +622,7 @@ Kai Ye*,
 <a href="https://hughw19.github.io/">He Wang</a>, 
 <a href="https://ericyi.github.io/">Li Yi</a>, 
 <a href="https://fxia22.github.io/">Fei Xia</a>,
-<a href="https://juewang725.github.io/">Jue Wang</a>,
+<a href="https://github.com/juewang725">Jue Wang</a>,
 <a href="https://cfcs.pku.edu.cn/baoquan/">Baoquan Chen</a>.
   
 <a href="https://arxiv.org/abs/2203.16319" target="_blank">arXiv</a>
@@ -640,7 +640,7 @@ Kai Ye*,
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICCV 2021 (Oral)</div><video src="./QingnanFan_files/iccv_2021_captra3.mp4" poster="./QingnanFan_files/iccv_2021_captra3_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="CAPTRA pose tracking" width="80%"></video></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICCV 2021 (Oral)</div><video data-src="./QingnanFan_files/iccv_2021_captra3.mp4" poster="./QingnanFan_files/iccv_2021_captra3_poster.jpg" autoplay muted loop playsinline preload="none" aria-label="CAPTRA pose tracking" width="80%"></video></div></div>
 <div class='paper-box-text' markdown="1">
 [CAPTRA: CAtegory-level Pose Tracking for Rigid and Articulated Objects from Point Clouds](./QingnanFan_files/iccv_2021_captra.pdf)
 
@@ -651,7 +651,7 @@ Qiang Zhou,
 <a href="https://geometry.stanford.edu/person.php?id=duanyq19">Yueqi Duan</a>, 
 <strong>Qingnan Fan</strong>, 
 <a href="https://cfcs.pku.edu.cn/baoquan/">Baoquan Chen</a>,
-<a href="http://ai.ucsd.edu/~haosu/">Hao Su</a>,
+<a href="https://www.haosu.ai/">Hao Su</a>,
 <a href="https://geometry.stanford.edu/member/guibas/index.html">Leonidas Guibas</a>.
 
 <a href="https://arxiv.org/abs/2104.03437">arXiv</a>
@@ -667,7 +667,7 @@ Qiang Zhou,
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2021 (Oral)</div><img src='./QingnanFan_files/cvpr21_localization_thumbnail_v2.png'  alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2021 (Oral)</div><img loading="lazy" decoding="async" data-src='./QingnanFan_files/cvpr21_localization_thumbnail_v2.png'  alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 [Robust Neural Routing Through Space Partitions for Camera Relocalization in Dynamic Indoor Environments](./QingnanFan_files/cvpr_2021_localization.pdf)
 
@@ -692,7 +692,7 @@ Ji Shi,
 </div>
 
 
-<!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2020</div><img src='./QingnanFan_files/nips_2020_v2.gif'  alt="sym" width="100%"></div></div>
+<!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2020</div><img loading="lazy" decoding="async" data-src='./QingnanFan_files/nips_2020_v2.gif'  alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 [Generative 3D Part Assembly via Dynamic Graph Learning](./QingnanFan_files/nips_2020_part_assembly.pdf)
 
@@ -719,16 +719,16 @@ press (<a href="https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650799676
 </div> -->
 
 
-<!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">SIGGRAPH & TOG 2014 </div><img src='./QingnanFan_files/a97-lu.gif' alt="sym" width="80%"></div></div>
+<!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">SIGGRAPH & TOG 2014 </div><img loading="lazy" decoding="async" data-src='./QingnanFan_files/a97-lu.gif' alt="sym" width="80%"></div></div>
 <div class='paper-box-text' markdown="1">
 [Build-to-Last: Strength to Weight 3D Printed Objects](https://www.dropbox.com/s/f84dqmtht41k8vv/a97-lu.pdf?dl=0)
 
-<a href="http://vr.sdu.edu.cn/~lulin/">Lin Lu</a>,
+<a href="https://irc.cs.sdu.edu.cn/~lulin/index.html">Lin Lu</a>,
 <a href="http://www.cs.bgu.ac.il/~asharf/">Andrei Sharf</a>,
 Haisen Zhao, Yuan Wei,
 <strong>Qingnan Fan</strong>, Xuelin Chen,
 <a href="http://www.animlife.com/">Yann Savoye</a>,
-<a href="http://www.cs.sdu.edu.cn/zh/60">Changhe Tu</a>,
+<a href="http://irc.cs.sdu.edu.cn/~chtu/index.html">Changhe Tu</a>,
 <a href="http://www.math.tau.ac.il/~dcor/">Daniel Cohen-Or</a>,
 <a href="http://www.cs.sdu.edu.cn/~baoquan/">Baoquan Chen</a>.
 
@@ -763,6 +763,30 @@ Haisen Zhao, Yuan Wei,
       }
     });
     if (focusTab) tabs[index].focus();
+    if (panels[index]) loadPanelMedia(panels[index]);
+  }
+
+  function loadPanelMedia(panel) {
+    if (panel.getAttribute('data-media-loaded') === 'true') {
+      panel.querySelectorAll('video').forEach(function (video) {
+        var playPromise = video.play();
+        if (playPromise && playPromise.catch) playPromise.catch(function () {});
+      });
+      return;
+    }
+    panel.querySelectorAll('img[data-src]').forEach(function (img) {
+      img.src = img.getAttribute('data-src');
+      img.removeAttribute('data-src');
+    });
+    panel.querySelectorAll('video[data-src]').forEach(function (video) {
+      video.src = video.getAttribute('data-src');
+      video.removeAttribute('data-src');
+      video.preload = 'metadata';
+      video.load();
+      var playPromise = video.play();
+      if (playPromise && playPromise.catch) playPromise.catch(function () {});
+    });
+    panel.setAttribute('data-media-loaded', 'true');
   }
 
   tablist.addEventListener('click', function (event) {
@@ -790,11 +814,11 @@ Haisen Zhao, Yuan Wei,
 
 # 🎖 Honors and Awards       
 - *2022*, Tencent Outstanding Contributor
-- *2020*, CCF Doctorial Dissertation Award Nominee (CCF 优博提名)
+- *2020*, CCF Doctoral Dissertation Award Nominee (CCF 优博提名)
 - *2018*, Academic Star Nominee of Shandong University (10/20000)
 - *2015*, Presidential Scholarship of Shandong University (35/20000) (Highest honor for students in SDU, only 35 elected among around 20000 candidates)
 
-# 📖 Educations
+# 📖 Education
 - *2019.09 - 2021.03*, PostDoc, Stanford University
 - *2014.09 - 2019.06*, Ph.D., Shandong University
 - *2010.09 - 2014.06*, Undergraduate, Shandong University
