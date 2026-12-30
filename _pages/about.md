@@ -341,6 +341,42 @@ ChunPing Liu.
 
 ## 📚 Embodied AI
 
+<div class='paper-box'><div class='paper-box-image'><div style="width:100%"><div class="badge">ECCV 2026 </div><video src="./images/compare/wildsplat_teaser.mp4" autoplay muted loop playsinline preload="auto" aria-label="WildSplat novel-view fly-through of an in-the-wild stone arch" style="display:block;width:100%;max-width:400px;height:auto;border:1px solid #e4e9f0;border-radius:6px;box-shadow:0 1px 4px rgba(20,40,80,0.08);background:#fff;"></video></div></div>
+<div class='paper-box-text' markdown="1">
+[WildSplat: Feedforward Gaussian Splatting from Unposed In-the-Wild Images](https://arxiv.org/pdf/2607.05347)
+
+Xiyu Zhang\*, Jingyu Zhuang\*, Hongjia Zhai, Zizheng Yan, Jinwei Chen, Guofeng Zhang, <strong>Qingnan Fan</strong>.
+
+<a href="https://arxiv.org/abs/2607.05347" target="_blank">arXiv</a>
+/
+<a href="https://zju3dv.github.io/wildsplat/" target="_blank">project page</a>
+/
+<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=2cY2zwUAAAAJ&amp;sortby=pubdate&amp;citation_for_view=2cY2zwUAAAAJ:70eg2SAEIzsC" target="_blank">Google Scholar</a>
+
+- WildSplat reconstructs a 3D Gaussian scene from sparse, unposed in-the-wild photos in a single forward pass.
+- A reference image controls the rendered appearance, so novel views stay consistent under changing illumination and weather.
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div style="width:100%"><div class="badge">ICML 2026 </div><video src="./images/compare/gsfixer_teaser.mp4" autoplay muted loop playsinline preload="auto" aria-label="GSFixer before and after: sparse-view 3DGS artifacts beside the restored novel view" style="display:block;width:100%;max-width:400px;height:auto;border:1px solid #e4e9f0;border-radius:6px;box-shadow:0 1px 4px rgba(20,40,80,0.08);background:#fff;"></video></div></div>
+<div class='paper-box-text' markdown="1">
+[GSFixer: Improving 3D Gaussian Splatting with Reference-Guided Video Diffusion Priors](https://arxiv.org/pdf/2508.09667)
+
+Xingyilang Yin\*, Qi Zhang\*, Jiahao Chang, Ying Feng, <strong>Qingnan Fan</strong>, Xi Yang, Chi-Man Pun, Huaqi Zhang, Xiaodong Cun.
+
+<a href="https://arxiv.org/abs/2508.09667" target="_blank">arXiv</a>
+/
+<a href="https://github.com/GVCLab/GSFixer" target="_blank">project page</a>
+/
+<a href="https://github.com/GVCLab/GSFixer" target="_blank">codes</a>
+/
+<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=2cY2zwUAAAAJ&amp;sortby=pubdate&amp;citation_for_view=2cY2zwUAAAAJ:blknAaTinKkC" target="_blank">Google Scholar</a>
+
+- GSFixer restores artifact novel views from sparse-view 3D Gaussian Splatting with a reference-guided video diffusion model.
+- Reference views supply 2D semantic and 3D geometric cues, and the fixed frames are distilled back into the 3DGS scene.
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2025 (Highlight)</div><img src='./QingnanFan_files/cvpr_2025.gif' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 [SLAM3R: Real-Time Dense Scene Reconstruction from Monocular RGB Videos](./QingnanFan_files/cvpr_2025.pdf)
