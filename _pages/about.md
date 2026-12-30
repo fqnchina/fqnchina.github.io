@@ -43,6 +43,38 @@ VIVO X300 series:
 
 ## 🧑‍🎨 Computational photography
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2026 </div><img src='https://images.ctfassets.net/yreyglvi5sud/ZNAZNcv4w9XCo7QXcNP77/37c368bccda05a442e40b3a4f18b1e17/image.png?bg=rgb%3Affffff&amp;fit=pad&amp;h=400&amp;w=1800' alt="PETAL style transfer comparisons" width="100%" style="aspect-ratio: 2.26; object-fit: cover;"></div></div>
+<div class='paper-box-text' markdown="1">
+[Enlightening Photographic Style Transfer with a Self-Supervised Photographic Embedding](https://link.springer.com/chapter/10.1007/978-3-032-37490-5_2)
+
+Chengxuan Zhu\*, Jiacong Fang\*, Shuchen Weng, Youwei Lyu, Jiajun Tang, <strong>Qingnan Fan</strong>, Chao Xu, Boxin Shi.
+
+<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=2cY2zwUAAAAJ&amp;sortby=pubdate&amp;citation_for_view=2cY2zwUAAAAJ:35N4QoGY0k4C" target="_blank">Google Scholar</a>
+/
+<a href="https://github.com/jiacongfang/PETAL" target="_blank">code</a>
+/
+<a href="https://petal-pku.pages.dev/" target="_blank">project page</a>
+
+- PETAL learns a photographic style embedding from changes in exposure, color, and tone through self-supervision.
+- A lightweight adaptive lookup table applies the reference style without test-time optimization.
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2026 </div><img src='https://images.ctfassets.net/yreyglvi5sud/2hpYswqZByDqhlksNeTd3N/20ba9bab456f794cfb8596e29c965da2/image.png?bg=rgb%3Affffff&amp;fit=pad&amp;h=400&amp;w=1800' alt="ID-PreFeR face restoration comparisons" width="100%" style="aspect-ratio: 2.67; object-fit: cover;"></div></div>
+<div class='paper-box-text' markdown="1">
+[ID-PreFeR: ID-Preserving Face Restoration with Mixed Data Quality](https://id-prefer.pages.dev/main_ECCV_26__ID_PreFeR.pdf)
+
+Chengxuan Zhu, Yuchen Hong, Qi Zhang, Bingtao Fu, Jinxiu Liang, Jinwei Chen, Huaqi Zhang, Chao Xu, Boxin Shi, <strong>Qingnan Fan</strong>.
+
+<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=2cY2zwUAAAAJ&amp;sortby=pubdate&amp;citation_for_view=2cY2zwUAAAAJ:NaGl4SEjCO4C" target="_blank">Google Scholar</a>
+/
+<a href="https://id-prefer.pages.dev/" target="_blank">project page</a>
+
+- ID-PreFeR uses both sharp and degraded reference photos of the same person to restore facial details.
+- It separates identity cues from blur and noise so the restored face retains the person’s features without copying defects from the references.
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">SIGGRAPH 2026 </div><img src='./QingnanFan_files/siggraph_26.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 [VeraRetouch: A Lightweight Fully Differentiable Framework for Multi-Task Reasoning Photo Retouching](./QingnanFan_files/VeraRetouch.pdf)
