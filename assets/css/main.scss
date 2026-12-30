@@ -255,20 +255,13 @@ html.js .pub-panel > h2 {
 }
 
 .transfer-device {
-    display: inline-block;
-    min-width: 9.5em;
+    display: block;
     font-weight: 700;
     color: #1c2430;
 }
 
 .transfer-list ul {
     margin: 0.35em 0 0 0.2em;
-}
-
-.transfer-press {
-    display: block;
-    margin: 0.2em 0 0 0.2em;
-    color: #4b5563;
 }
 
 .page__content h2 {
@@ -320,7 +313,6 @@ html.js .pub-panel > h2 {
     }
 
     .transfer-device {
-        display: block;
         margin-bottom: 0.15em;
     }
 }
