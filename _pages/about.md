@@ -112,7 +112,7 @@ Chengxuan Zhu, Yuchen Hong, Qi Zhang, Bingtao Fu, Jinxiu Liang, Jinwei Chen, Hua
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">SIGGRAPH 2026 </div><img src='./QingnanFan_files/siggraph_26.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div style="width:100%;max-width:400px"><div class="badge">SIGGRAPH 2026 </div><div style="display:flex;align-items:center;gap:4px;width:100%;padding:3px;border:1px solid #e4e9f0;border-radius:6px;box-shadow:0 1px 4px rgba(20,40,80,0.08);background:#fff;box-sizing:border-box"><img src="./images/compare/veraretouch_left.webp" alt="VeraRetouch Auto, Style, and Param comparisons" style="display:block;width:68%;max-width:none;height:auto;border:0;border-radius:0;box-shadow:none;object-fit:contain;background:#fff"><video src="./images/compare/veraretouch_auto.mp4" autoplay muted loop playsinline preload="auto" aria-label="VeraRetouch Auto mode demo" style="display:block;width:32%;height:auto;border:0;border-radius:10px;background:#fff"></video></div></div></div>
 <div class='paper-box-text' markdown="1">
 [VeraRetouch: A Lightweight Fully Differentiable Framework for Multi-Task Reasoning Photo Retouching](./QingnanFan_files/VeraRetouch.pdf)
 
@@ -129,7 +129,7 @@ Yihong Guo, Youwei Lyu, Jiajun Tang, Yizhuo Zhou, Hongliang Wang, Jinwei Chen, C
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2026 </div><img src='./images/compare/livemoments_task.webp' alt="Original Live Photo key frame, the reselected frame, and the LiveMoments restoration" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div style="width:100%"><div class="badge">ICLR 2026 </div><video src="./images/compare/livemoments_teaser.mp4" autoplay muted loop playsinline preload="auto" aria-label="LiveMoments project teaser: reselected Live Photo frames and restoration" style="display:block;width:100%;max-width:400px;height:auto;border:1px solid #e4e9f0;border-radius:6px;box-shadow:0 1px 4px rgba(20,40,80,0.08);background:#fff;"></video></div></div>
 <div class='paper-box-text' markdown="1">
 [LiveMoments: Reselected Key Photo Restoration in Live Photos via Reference-guided Diffusion](./QingnanFan_files/iclr_2026.pdf)
 
@@ -224,7 +224,7 @@ ChunPing Liu.
 </div>
 
 
-<div class='paper-box'><div class='paper-box-image'><div style="width:100%"><div class="badge">TPAMI 2021 </div><img src='./QingnanFan_files/tpami21_thumbnail.gif' alt="Decoupled learning examples for parameterized image operators" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div style="width:78%;margin:0 auto"><div class="badge">TPAMI 2021 </div><img src='./QingnanFan_files/tpami21_thumbnail.gif' alt="Decoupled learning examples for parameterized image operators" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 [A General Decoupled Learning Framework for Parameterized Image Operators](./QingnanFan_files/tpami_2021.pdf)
 
