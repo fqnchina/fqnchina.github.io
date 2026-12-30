@@ -358,7 +358,7 @@ Xiyu Zhang\*, Jingyu Zhuang\*, Hongjia Zhai, Zizheng Yan, Jinwei Chen, Guofeng Z
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div style="width:100%"><div class="badge">ICML 2026 </div><video src="./images/compare/gsfixer_teaser.mp4" autoplay muted loop playsinline preload="auto" aria-label="GSFixer before and after: sparse-view 3DGS artifacts beside the restored novel view" style="display:block;width:100%;max-width:400px;height:auto;border:1px solid #e4e9f0;border-radius:6px;box-shadow:0 1px 4px rgba(20,40,80,0.08);background:#fff;"></video></div></div>
+<div class='paper-box'><div class='paper-box-image'><div style="width:100%"><div class="badge">ICML 2026 </div><video src="./images/compare/gsfixer_teaser.mp4" autoplay muted loop playsinline preload="auto" aria-label="GSFixer restored novel-view fly-through" style="display:block;width:100%;max-width:400px;height:auto;border:1px solid #e4e9f0;border-radius:6px;box-shadow:0 1px 4px rgba(20,40,80,0.08);background:#fff;"></video></div></div>
 <div class='paper-box-text' markdown="1">
 [GSFixer: Improving 3D Gaussian Splatting with Reference-Guided Video Diffusion Priors](https://arxiv.org/pdf/2508.09667)
 
