@@ -50,7 +50,7 @@ VIVO X300 series:
 
 ## 🧑‍🎨 Computational photography
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2026 </div><img src='https://images.ctfassets.net/yreyglvi5sud/ZNAZNcv4w9XCo7QXcNP77/37c368bccda05a442e40b3a4f18b1e17/image.png?bg=rgb%3Affffff&amp;fit=pad&amp;h=400&amp;w=1800' alt="PETAL style transfer comparisons" width="100%" style="aspect-ratio: 2.26; object-fit: cover;"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2026 </div><img src='./images/petal_thumbnail.png' alt="PETAL photographic style transfer: reference, content, and result" width="100%" style="aspect-ratio: 3.03; object-fit: contain; background: #fff;"></div></div>
 <div class='paper-box-text' markdown="1">
 [Enlightening Photographic Style Transfer with a Self-Supervised Photographic Embedding](https://link.springer.com/chapter/10.1007/978-3-032-37490-5_2)
 
@@ -67,7 +67,7 @@ Chengxuan Zhu\*, Jiacong Fang\*, Shuchen Weng, Youwei Lyu, Jiajun Tang, <strong>
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2026 </div><img src='https://images.ctfassets.net/yreyglvi5sud/2hpYswqZByDqhlksNeTd3N/20ba9bab456f794cfb8596e29c965da2/image.png?bg=rgb%3Affffff&amp;fit=pad&amp;h=400&amp;w=1800' alt="ID-PreFeR face restoration comparisons" width="100%" style="aspect-ratio: 2.67; object-fit: cover;"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2026 </div><img src='./images/idprefer_thumbnail.png' alt="ID-PreFeR face restoration: degraded input and restored result" width="100%" style="aspect-ratio: 2.00; object-fit: contain; background: #fff;"></div></div>
 <div class='paper-box-text' markdown="1">
 [ID-PreFeR: ID-Preserving Face Restoration with Mixed Data Quality](https://id-prefer.pages.dev/main_ECCV_26__ID_PreFeR.pdf)
 
