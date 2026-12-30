@@ -27,25 +27,25 @@ I obtained my PhD degree in the  <a href="http://www.cs.sdu.edu.cn/">Computer Sc
 
 My research focus lies in computational photography and Embodied AI.  I have published 40+ papers <a href='https://scholar.google.com/citations?user=2cY2zwUAAAAJ&hl=en'><img src="https://img.shields.io/endpoint?logo=Google%20Scholar&url=https%3A%2F%2Fraw.githubusercontent.com%2Ffqnchina%2Ffqnchina.github.io%2Fgoogle-scholar-stats%2Fgs_data_shieldsio.json%3Fv%3D20261028&labelColor=f6f6f6&color=00369f&style=flat&label=citations"></a> at the top international conferences such as SIGGRAPH, CVPR, ICCV, including 10+ oral papers.
 
-<p class="internship-note">👩‍🎓🧑‍🎓 <strong>Internship at VIVO.</strong> If you are interested in the research internship on computational photography, 3DV and Embodied AI, feel free to drop me an email.</p>
+<p class="internship-note">👩‍🎓🧑‍🎓 <strong>Internship at vivo.</strong> If you are interested in the research internship on computational photography, 3DV and Embodied AI, feel free to drop me an email.</p>
 
 # 🔥 Tech Transfer
 
 <ul class="transfer-list">
-  <li><span class="transfer-device">VIVO X500 series:</span>
+  <li><span class="transfer-device">vivo X500 series:</span>
     <ul>
       <li>Reflection removal for museum photography</li>
       <li>Museum Refined: restoring the original colors of cultural relics (Press: Xinhua News Agency <a href="https://weixin.qq.com/sph/AdIDSY9yVm" target="_blank">[1]</a> <a href="https://weixin.qq.com/sph/A1WlxGNu3W" target="_blank">[2]</a>)</li>
     </ul>
   </li>
-  <li><span class="transfer-device">VIVO X300 series:</span>
+  <li><span class="transfer-device">vivo X300 series:</span>
     <ul>
       <li><a href="https://www.dxomark.com/vivo-x300-pro-camera-test//">Text image (Chinese/English) enhancement via diffusion prior</a></li>
       <li><a href="https://www.dxomark.com/vivo-x300-pro-camera-test//">Landmark image enhancement via reference-guided diffusion</a> (Press: <a href="https://weixin.qq.com/sph/AHdZjKxi9e" target="_blank">Xinhua News Agency</a>)</li>
       <li><a href="https://www.dxomark.com/vivo-x300-pro-camera-test//">Lens bokeh distillation via one-step diffusion</a></li>
     </ul>
   </li>
-  <li><span class="transfer-device">VIVO X200 series:</span>
+  <li><span class="transfer-device">vivo X200 series:</span>
     <ul>
       <li><a href="https://www.dxomark.com/putting-the-vivo-x200-pro-to-the-test-in-china/">Telephoto enhancement via high-fidelity one-step diffusion</a></li>
     </ul>
