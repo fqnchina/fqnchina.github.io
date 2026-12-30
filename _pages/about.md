@@ -41,6 +41,13 @@ VIVO X300 series:
 # 📝 Selected Publications 
 **Equal contribution**$^\star$
 
+<div class="pub-tabs" role="tablist" aria-label="Publication groups">
+  <button type="button" class="pub-tab is-active" role="tab" id="tab-computational-photography" aria-controls="panel-computational-photography" aria-selected="true" tabindex="0">Computational photography</button>
+  <button type="button" class="pub-tab" role="tab" id="tab-embodied-ai" aria-controls="panel-embodied-ai" aria-selected="false" tabindex="-1">Embodied AI</button>
+</div>
+
+<div class="pub-panel is-active" role="tabpanel" id="panel-computational-photography" aria-labelledby="tab-computational-photography" markdown="1">
+
 ## 🧑‍🎨 Computational photography
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2026 </div><img src='https://images.ctfassets.net/yreyglvi5sud/ZNAZNcv4w9XCo7QXcNP77/37c368bccda05a442e40b3a4f18b1e17/image.png?bg=rgb%3Affffff&amp;fit=pad&amp;h=400&amp;w=1800' alt="PETAL style transfer comparisons" width="100%" style="aspect-ratio: 2.26; object-fit: cover;"></div></div>
@@ -106,6 +113,21 @@ Clara Xue*, <a href="https://scholar.google.com/citations?user=Dt5LAqcAAAAJ&hl=e
 
 - The first to address the problem of reselected key photo restoration in Live Photos.
 - LiveMoments significantly improves perceptual quality and fidelity over existing solutions, including the recent flagships from vivo and iPhone.
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2026 </div><img src='./images/hifipix_teaser.png' alt="HiFiPix high-fidelity real-world super-resolution comparisons" width="100%" style="aspect-ratio: 2.50; object-fit: contain; background: #fff;"></div></div>
+<div class='paper-box-text' markdown="1">
+[HiFiPix: Bringing High-Fidelity Real-World Super-Resolution Back to Pixel Space](https://arxiv.org/abs/2610.35515)
+
+Wenjie Li\*, Du Chen\*, Hui Wang, Linlong Fan, Youwei Lv, Zeyi Chen, Zehan Chen, Jinwei Chen, Heng Guo, Zhanyu Ma, <strong>Qingnan Fan</strong>.
+
+<a href="https://arxiv.org/abs/2610.35515" target="_blank">arXiv</a>
+/
+<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=2cY2zwUAAAAJ&amp;sortby=pubdate&amp;citation_for_view=2cY2zwUAAAAJ:vV6vV6tmYwMC" target="_blank">Google Scholar</a>
+
+- HiFiPix moves real-world image super-resolution from VAE latent space to pixel-space diffusion, avoiding latent compression loss for ultra high-fidelity restoration.
+- A Cross-Scale Wavelet Discriminator and Mixup Contrastive Self-Distillation suppress patch boundary artifacts, and Selective LoRA Pruning keeps generative detail with minimal fidelity loss.
 </div>
 </div>
 
@@ -297,6 +319,10 @@ ChunPing Liu.
 - An interactive real-time video segmentation algorithm. Significantly improve the video cutout accuracy and efficiency.
 </div>
 </div>
+
+</div>
+
+<div class="pub-panel" role="tabpanel" id="panel-embodied-ai" aria-labelledby="tab-embodied-ai" markdown="1">
 
 ## 📚 Embodied AI
 
@@ -661,6 +687,55 @@ Haisen Zhao, Yuan Wei,
 - Reduce the material cost and weight of a given object while providing a durable printed model that is resistant to impact and external forces.
 </div>
 </div> -->
+
+</div>
+
+<script>
+(function () {
+  var tablist = document.querySelector('.pub-tabs');
+  if (!tablist) return;
+
+  var tabs = Array.prototype.slice.call(tablist.querySelectorAll('[role="tab"]'));
+  var panels = tabs.map(function (tab) {
+    return document.getElementById(tab.getAttribute('aria-controls'));
+  });
+
+  function activate(index, focusTab) {
+    tabs.forEach(function (tab, i) {
+      var selected = i === index;
+      tab.classList.toggle('is-active', selected);
+      tab.setAttribute('aria-selected', selected ? 'true' : 'false');
+      tab.tabIndex = selected ? 0 : -1;
+      if (panels[i]) {
+        panels[i].classList.toggle('is-active', selected);
+        panels[i].hidden = !selected;
+      }
+    });
+    if (focusTab) tabs[index].focus();
+  }
+
+  tablist.addEventListener('click', function (event) {
+    var tab = event.target.closest('[role="tab"]');
+    if (!tab) return;
+    activate(tabs.indexOf(tab), false);
+  });
+
+  tablist.addEventListener('keydown', function (event) {
+    var current = tabs.indexOf(document.activeElement);
+    if (current < 0) return;
+    var next = current;
+    if (event.key === 'ArrowRight' || event.key === 'ArrowDown') next = (current + 1) % tabs.length;
+    else if (event.key === 'ArrowLeft' || event.key === 'ArrowUp') next = (current - 1 + tabs.length) % tabs.length;
+    else if (event.key === 'Home') next = 0;
+    else if (event.key === 'End') next = tabs.length - 1;
+    else return;
+    event.preventDefault();
+    activate(next, true);
+  });
+
+  activate(0, false);
+})();
+</script>
 
 # 🎖 Honors and Awards       
 - *2022*, Tencent Outstanding Contributor
