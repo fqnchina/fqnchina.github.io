@@ -285,6 +285,15 @@ html.js .pub-panel > h2 {
     color: #4b5563;
 }
 
+.sidebar .author__urls-wrapper,
+.sidebar .author__urls,
+.sidebar .author__urls li,
+.sidebar .author__urls-wrapper div {
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: break-word;
+}
+
 .author__urls a:hover {
     color: #00369f;
 }

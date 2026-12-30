@@ -14,7 +14,7 @@
   margin-bottom: 1em;
 
   @include breakpoint($large) {
-    @include span(3 of 12);
+    @include span(2 of 12);
     opacity: 1;
     -webkit-transition: opacity 0.2s ease-in-out;
             transition: opacity 0.2s ease-in-out;
@@ -97,16 +97,18 @@
     max-width: 84px;
     min-width: 75px;
     object-fit: cover;
-    object-position: center 18%;
+    object-position: center center;
     border-radius: 50%;
 
     @include breakpoint($large) {
-      width: 168px;
-      height: 168px;
-      max-width: 168px;
+      width: 156px;
+      height: 156px;
+      max-width: 156px;
       padding: 0;
       border: 3px solid #eef2f7;
       box-shadow: 0 1px 4px rgba(15, 35, 70, 0.08);
+      object-fit: cover;
+      object-position: center center;
     }
   }
 }
