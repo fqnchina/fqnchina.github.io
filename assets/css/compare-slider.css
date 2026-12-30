@@ -4,7 +4,7 @@
   max-width: 400px;
 }
 
-.paper-box-image > div:not(.ba-card) > img {
+.paper-box .paper-box-image > div:not(.ba-card) > img {
   display: block;
   width: 100%;
   max-width: 400px;
@@ -33,7 +33,7 @@
   pointer-events: none;
 }
 
-.paper-box-image .ba-card img {
+.paper-box .paper-box-image .ba-card img {
   max-width: none;
   border: 0;
   border-radius: 0;
@@ -58,10 +58,11 @@
   user-select: none;
 }
 
-.ba-stage img {
+.paper-box .paper-box-image .ba-stage img {
   display: block;
   width: 100%;
   height: 100%;
+  max-width: none;
   object-fit: cover;
   pointer-events: none;
 }
@@ -156,9 +157,10 @@
   text-transform: uppercase;
 }
 
-.ba-ref img {
+.paper-box .paper-box-image .ba-ref img {
   display: block;
   width: 100%;
+  max-width: none;
   height: 56px;
   object-fit: cover;
   object-position: center 68%;
@@ -174,8 +176,9 @@
   margin-top: 8px;
 }
 
-.ba-refs img {
+.paper-box .paper-box-image .ba-refs img {
   width: calc((100% - 16px) / 5);
+  max-width: none;
   height: auto;
   aspect-ratio: 1;
   object-fit: cover;
@@ -195,7 +198,7 @@
     margin: 0;
   }
   .ba-stage { height: 220px; }
-  .paper-box-image > div:not(.ba-card) > img { height: 220px; }
+  .paper-box .paper-box-image > div:not(.ba-card) > img { height: 220px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
