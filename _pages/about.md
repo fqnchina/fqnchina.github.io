@@ -25,21 +25,26 @@ I was a Postdoctoral Researcher in Stanford University supervised by <a href="ht
 
 I obtained my PhD degree in the  <a href="http://www.cs.sdu.edu.cn/">Computer Science and Technology School</a> of <a href="http://www.sdu.edu.cn/">Shandong University</a> at 2019. I was supervised by <a href="http://www.cs.sdu.edu.cn/~baoquan/"> Prof. Baoquan Chen</a>.
 
-My research focus lies in computational photography and Embodied AI.  I have published 40+ papers <a href='https://scholar.google.com/citations?user=2cY2zwUAAAAJ&hl=en'><img src="https://img.shields.io/endpoint?logo=Google%20Scholar&url=https%3A%2F%2Fraw.githubusercontent.com%2Ffqnchina%2Ffqnchina.github.io%2Fgoogle-scholar-stats%2Fgs_data_shieldsio.json%3Fv%3D20261028&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a> at the top international conferences such as SIGGRAPH, CVPR, ICCV, including 10+ oral papers.
+My research focus lies in computational photography and Embodied AI.  I have published 40+ papers <a href='https://scholar.google.com/citations?user=2cY2zwUAAAAJ&hl=en'><img src="https://img.shields.io/endpoint?logo=Google%20Scholar&url=https%3A%2F%2Fraw.githubusercontent.com%2Ffqnchina%2Ffqnchina.github.io%2Fgoogle-scholar-stats%2Fgs_data_shieldsio.json%3Fv%3D20261028&labelColor=f6f6f6&color=00369f&style=flat&label=citations"></a> at the top international conferences such as SIGGRAPH, CVPR, ICCV, including 10+ oral papers.
 
-👩‍🎓🧑‍🎓 <span style="color:blue">**Internship at VIVO.** If you are interested in the research internship on computational photography, 3DV and Embodied AI, feel free to drop me an email.</span>
+<p class="internship-note">👩‍🎓🧑‍🎓 <strong>Internship at VIVO.</strong> If you are interested in the research internship on computational photography, 3DV and Embodied AI, feel free to drop me an email.</p>
 
 # 🔥 Tech Transfer
 
-VIVO X200 series: <a href="https://www.dxomark.com/putting-the-vivo-x200-pro-to-the-test-in-china/">Telephoto enhancement via high-fidelity one-step diffusion​</a>
+<ul class="transfer-list">
+  <li><span class="transfer-device">VIVO X200 series:</span> <a href="https://www.dxomark.com/putting-the-vivo-x200-pro-to-the-test-in-china/">Telephoto enhancement via high-fidelity one-step diffusion</a></li>
+  <li><span class="transfer-device">VIVO X300 series:</span>
+    <ul>
+      <li><a href="https://www.dxomark.com/vivo-x300-pro-camera-test//">Text image (Chinese/English) enhancement via diffusion prior</a></li>
+      <li><a href="https://www.dxomark.com/vivo-x300-pro-camera-test//">Landmark image enhancement via reference-guided diffusion</a> (Press: <a href="https://h.xinhuaxmt.com/vh512/share/13102947?docid=13102947&newstype=1001&d=13526a3&channel=weixin" target="_blank">Xinhua News Agency</a>)</li>
+      <li><a href="https://www.dxomark.com/vivo-x300-pro-camera-test//">Lens bokeh distillation via one-step diffusion</a></li>
+    </ul>
+  </li>
+</ul>
 
-VIVO X300 series: 
-- <a href="https://www.dxomark.com/vivo-x300-pro-camera-test//">Text image (Chinese/English) enhancement via diffusion prior​</a>
-- <a href="https://www.dxomark.com/vivo-x300-pro-camera-test//">Landmark image enhancement via reference-guided diffusion​</a> (Press: <a href="https://h.xinhuaxmt.com/vh512/share/13102947?docid=13102947&newstype=1001&d=13526a3&channel=weixin" target="_blank">Xinhua News Agency</a>)
-- <a href="https://www.dxomark.com/vivo-x300-pro-camera-test//">Lens bokeh distillation via one-step diffusion</a>
+# 📝 Selected Publications
 
-# 📝 Selected Publications 
-**Equal contribution**$^\star$
+<p class="equal-note"><strong>Equal contribution</strong><sup class="equal-star" title="Equal contribution">⋆</sup></p>
 
 <div class="pub-tabs" role="tablist" aria-label="Publication groups">
   <button type="button" class="pub-tab is-active" role="tab" id="tab-computational-photography" aria-controls="panel-computational-photography" aria-selected="true" tabindex="0">Computational photography</button>
@@ -356,7 +361,7 @@ Yuzheng Liu*,
 <a href="https://siyandong.github.io/">Siyan Dong*</a>,
 <a href="https://ffrivera0.github.io/">Shuzhe Wang*</a>,
 <a href="http://b1ueber2y.me/">Shaohui Liu</a>,
-<a href="">Lulu Cai</a>,
+Lulu Cai,
 <strong>Qingnan Fan</strong>, 
 <a href="https://users.aalto.fi/~kannalj1/">Juho Kannala</a>,
 <a href="https://yanchaoyang.github.io/">Yanchao Yang</a>.
