@@ -32,11 +32,18 @@ My research focus lies in computational photography and Embodied AI.  I have pub
 # 🔥 Tech Transfer
 
 <ul class="transfer-list">
+  <li><span class="transfer-device">VIVO X500 series:</span>
+    <ul>
+      <li>Reflection removal for museum photography</li>
+      <li>Museum Refined: restoring the original colors of cultural relics</li>
+    </ul>
+    <span class="transfer-press">(Press: Xinhua News Agency <a href="https://weixin.qq.com/sph/AdIDSY9yVm" target="_blank">[1]</a> <a href="https://weixin.qq.com/sph/A1WlxGNu3W" target="_blank">[2]</a>)</span>
+  </li>
   <li><span class="transfer-device">VIVO X200 series:</span> <a href="https://www.dxomark.com/putting-the-vivo-x200-pro-to-the-test-in-china/">Telephoto enhancement via high-fidelity one-step diffusion</a></li>
   <li><span class="transfer-device">VIVO X300 series:</span>
     <ul>
       <li><a href="https://www.dxomark.com/vivo-x300-pro-camera-test//">Text image (Chinese/English) enhancement via diffusion prior</a></li>
-      <li><a href="https://www.dxomark.com/vivo-x300-pro-camera-test//">Landmark image enhancement via reference-guided diffusion</a> (Press: <a href="https://h.xinhuaxmt.com/vh512/share/13102947?docid=13102947&newstype=1001&d=13526a3&channel=weixin" target="_blank">Xinhua News Agency</a>)</li>
+      <li><a href="https://www.dxomark.com/vivo-x300-pro-camera-test//">Landmark image enhancement via reference-guided diffusion</a> (Press: <a href="https://weixin.qq.com/sph/AHdZjKxi9e" target="_blank">Xinhua News Agency</a>)</li>
       <li><a href="https://www.dxomark.com/vivo-x300-pro-camera-test//">Lens bokeh distillation via one-step diffusion</a></li>
     </ul>
   </li>
