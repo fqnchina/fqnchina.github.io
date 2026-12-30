@@ -178,7 +178,7 @@ Linwei Dong*, <strong>Qingnan Fan*</strong>, Yihong Guo, Zhonghao Wang, Qi Zhang
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2025 </div><img src='./QingnanFan_files/nips_2025.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2025 </div><img src='./QingnanFan_files/nips_2025.webp' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 [Text-Aware Real-World Image Super-Resolution via Diffusion Model with Joint Segmentation Decoders](./QingnanFan_files/nips_2025.pdf)
 
@@ -208,7 +208,7 @@ Guoqiang Liang, <strong>Qingnan Fan</strong>, Bingtao Fu, Jinwei Chen, Hong Gu, 
 </div>
 </div> -->
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2021 </div><img src='./QingnanFan_files/cvpr21_manga_thumbnailv2.png'  alt="sym" width="375"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2021 </div><img src='./QingnanFan_files/cvpr21_manga_thumbnailv2.webp'  alt="sym" width="375"></div></div>
 <div class='paper-box-text' markdown="1">
 [Generating Manga from Illustrations via Mimicking Manga Creation Workflow](https://www.dropbox.com/s/33mbcwfv3e4n1v7/cvpr21_manga.pdf?dl=0)
 
@@ -224,7 +224,7 @@ ChunPing Liu.
 </div>
 
 
-<div class='paper-box'><div class='paper-box-image'><div style="width:100%"><div class="badge">TPAMI 2021 </div><img src='./QingnanFan_files/tpami21_thumbnail.gif' alt="Decoupled learning examples for parameterized image operators" width="100%" style="width:78%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div style="width:100%"><div class="badge">TPAMI 2021 </div><video src="./QingnanFan_files/tpami21_thumbnail.mp4" poster="./QingnanFan_files/tpami21_thumbnail_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Decoupled learning examples for parameterized image operators" width="100%" style="width:78%"></video></div></div>
 <div class='paper-box-text' markdown="1">
 [A General Decoupled Learning Framework for Parameterized Image Operators](./QingnanFan_files/tpami_2021.pdf)
 
@@ -244,7 +244,7 @@ ChunPing Liu.
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">SIGGRAPH Asia & TOG 2018 </div><img src='./QingnanFan_files/siga18_thumbnail.png'  alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">SIGGRAPH Asia & TOG 2018 </div><img src='./QingnanFan_files/siga18_thumbnail.webp'  alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 [Image Smoothing via Unsupervised Learning](./QingnanFan_files/siggraph_asia_2018.pdf)
 
@@ -310,7 +310,7 @@ ChunPing Liu.
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">SIGGRAPH Asia & TOG 2015 </div><img src='./QingnanFan_files/siga_2015.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">SIGGRAPH Asia & TOG 2015 </div><video src="./QingnanFan_files/siga_2015.mp4" poster="./QingnanFan_files/siga_2015_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="JumpCut video cutout" width="100%"></video></div></div>
 <div class='paper-box-text' markdown="1">
 [JumpCut: Non-Successive Mask Transfer and Interpolation for Video Cutout](https://www.dropbox.com/s/q2xvrag0g5l8wii/%5B2015%5D%5Bsiggraph_asia%5DJumpCut%20Non-Successive%20Mask%20Transfer%20and%20Interpolation%20for%20Video%20Cutout.pdf?dl=0)
 
@@ -377,7 +377,7 @@ Xingyilang Yin\*, Qi Zhang\*, Jiahao Chang, Ying Feng, <strong>Qingnan Fan</stro
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2025 (Highlight)</div><img src='./QingnanFan_files/cvpr_2025.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2025 (Highlight)</div><video src="./QingnanFan_files/cvpr_2025.mp4" poster="./QingnanFan_files/cvpr_2025_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="SLAM3R dense reconstruction" width="100%"></video></div></div>
 <div class='paper-box-text' markdown="1">
 [SLAM3R: Real-Time Dense Scene Reconstruction from Monocular RGB Videos](./QingnanFan_files/cvpr_2025.pdf)
 
@@ -424,7 +424,7 @@ Lulu Cai,
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">SIGGRAPH Asia & TOG 2023</div><img src='./QingnanFan_files/siga_2023_activity_small.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">SIGGRAPH Asia & TOG 2023</div><video src="./QingnanFan_files/siga_2023_activity_small.mp4" poster="./QingnanFan_files/siga_2023_activity_small_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Scene-aware activity program generation" width="100%"></video></div></div>
 <div class='paper-box-text' markdown="1">
 [Scene-aware Activity Program Generation with Language Guidance](./QingnanFan_files/sigatog_2023.pdf)
 
@@ -444,7 +444,7 @@ Zejia Su,
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">SIGGRAPH Asia 2023</div><img src='./QingnanFan_files/siga_2023_ease.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">SIGGRAPH Asia 2023</div><video src="./QingnanFan_files/siga_2023_ease.mp4" poster="./QingnanFan_files/siga_2023_ease_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="C·ASE physics-based character skills" width="100%"></video></div></div>
 <div class='paper-box-text' markdown="1">
 [C·ASE: Learning Conditional Adversarial Skill Embeddings for Physics-based Characters](./QingnanFan_files/siga_2023.pdf)
 
@@ -465,7 +465,7 @@ Zejia Su,
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2023</div><img src='./QingnanFan_files/iclr_2023.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2023</div><video src="./QingnanFan_files/iclr_2023.mp4" poster="./QingnanFan_files/iclr_2023_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="DualAfford dual-gripper manipulation" width="100%"></video></div></div>
 <div class='paper-box-text' markdown="1">
 [DualAfford: Learning Collaborative Visual Affordance for Dual-gripper Object Manipulation](./QingnanFan_files/iclr_2023.pdf)
   
@@ -488,7 +488,7 @@ Yourong Zhang,
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2023</div><img src='./QingnanFan_files/cvpr_2023.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2023</div><video src="./QingnanFan_files/cvpr_2023.mp4" poster="./QingnanFan_files/cvpr_2023_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="3D-aware object goal navigation" width="100%"></video></div></div>
 <div class='paper-box-text' markdown="1">
 [3D-Aware Object Goal Navigation via Simultaneous Exploration and Identification](./QingnanFan_files/cvpr_2023.pdf)
   
@@ -509,7 +509,7 @@ Yourong Zhang,
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2022</div><img src='./QingnanFan_files/vat_mart.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2022</div><video src="./QingnanFan_files/vat_mart.mp4" poster="./QingnanFan_files/vat_mart_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="VAT-Mart articulated object manipulation" width="100%"></video></div></div>
 <div class='paper-box-text' markdown="1">
 [VAT-Mart: Learning Visual Action Trajectory Proposals for Manipulating 3D ARTiculated Objects](./QingnanFan_files/iclr_2022.pdf)
   
@@ -560,7 +560,7 @@ Hanxiang Ren*,
 </div>
 </div> -->
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2022</div><img src='./QingnanFan_files/eccv_2022_AdaAfford.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2022</div><video src="./QingnanFan_files/eccv_2022_AdaAfford.mp4" poster="./QingnanFan_files/eccv_2022_AdaAfford_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="AdaAfford manipulation" width="100%"></video></div></div>
 <div class='paper-box-text' markdown="1">
 [AdaAfford: Learning to Adapt Manipulation Affordance for 3D Articulated Objects via Few-shot Interactions](./QingnanFan_files/eccv_2022_AdaAfford.pdf)
   
@@ -585,7 +585,7 @@ Jiaqi Ke,
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2022</div><img src='./QingnanFan_files/eccv_2022_localization.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2022</div><video src="./QingnanFan_files/eccv_2022_localization.mp4" poster="./QingnanFan_files/eccv_2022_localization_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Active camera localization" width="100%"></video></div></div>
 <div class='paper-box-text' markdown="1">
 [Towards Accurate Active Camera Localization](./QingnanFan_files/eccv_2022_localization.pdf)
   
@@ -612,7 +612,7 @@ Sheng Wang,
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2022</div><img src='./QingnanFan_files/cvpr22_mapping.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2022</div><video src="./QingnanFan_files/cvpr22_mapping_thumb.mp4" poster="./QingnanFan_files/cvpr22_mapping_thumb_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Multi-robot active mapping" width="100%"></video></div></div>
 <div class='paper-box-text' markdown="1">
 [Multi-Robot Active Mapping via Neural Bipartite Graph Matching](./QingnanFan_files/cvpr_2022_mapping.pdf)
   
@@ -640,7 +640,7 @@ Kai Ye*,
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICCV 2021 (Oral)</div><img src='./QingnanFan_files/iccv_2021_captra3.gif' alt="sym" width="80%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICCV 2021 (Oral)</div><video src="./QingnanFan_files/iccv_2021_captra3.mp4" poster="./QingnanFan_files/iccv_2021_captra3_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="CAPTRA pose tracking" width="80%"></video></div></div>
 <div class='paper-box-text' markdown="1">
 [CAPTRA: CAtegory-level Pose Tracking for Rigid and Articulated Objects from Point Clouds](./QingnanFan_files/iccv_2021_captra.pdf)
 
