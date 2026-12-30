@@ -65,6 +65,21 @@ My research focus lies in computational photography and Embodied AI.  I have pub
 
 ## 🧑‍🎨 Computational photography
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027 </div><img src='./images/compare/hifipix_detail.webp' alt="Low-quality input beside LucidFlux and HiFiPix, with zoomed leaf details" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+[HiFiPix: Bringing High-Fidelity Real-World Super-Resolution Back to Pixel Space](https://arxiv.org/abs/2610.35515)
+
+Wenjie Li\*, Du Chen\*, Hui Wang, Linlong Fan, Youwei Lv, Zeyi Chen, Zehan Chen, Jinwei Chen, Heng Guo, Zhanyu Ma, <strong>Qingnan Fan</strong>.
+
+<a href="https://arxiv.org/abs/2610.35515" target="_blank">arXiv</a>
+/
+<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=2cY2zwUAAAAJ&amp;sortby=pubdate&amp;citation_for_view=2cY2zwUAAAAJ:vV6vV6tmYwMC" target="_blank">Google Scholar</a>
+
+- HiFiPix moves real-world image super-resolution from VAE latent space to pixel-space diffusion, avoiding latent compression loss for ultra high-fidelity restoration.
+- A Cross-Scale Wavelet Discriminator and Mixup Contrastive Self-Distillation suppress patch boundary artifacts, and Selective LoRA Pruning keeps generative detail with minimal fidelity loss.
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2026 </div><img src='./images/compare/petal_side_by_side.webp' alt="Content photograph beside the PETAL result, with the style reference below" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 [Enlightening Photographic Style Transfer with a Self-Supervised Photographic Embedding](https://link.springer.com/chapter/10.1007/978-3-032-37490-5_2)
@@ -114,7 +129,7 @@ Yihong Guo, Youwei Lyu, Jiajun Tang, Yizhuo Zhou, Hongliang Wang, Jinwei Chen, C
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2026 </div><img src='./QingnanFan_files/iclr_2026.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2026 </div><img src='./images/compare/livemoments_task.webp' alt="Original Live Photo key frame, the reselected frame, and the LiveMoments restoration" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 [LiveMoments: Reselected Key Photo Restoration in Live Photos via Reference-guided Diffusion](./QingnanFan_files/iclr_2026.pdf)
 
@@ -128,21 +143,6 @@ Clara Xue*, <a href="https://scholar.google.com/citations?user=Dt5LAqcAAAAJ&hl=e
 
 - The first to address the problem of reselected key photo restoration in Live Photos.
 - LiveMoments significantly improves perceptual quality and fidelity over existing solutions, including the recent flagships from vivo and iPhone.
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2026 </div><img src='./images/hifipix_teaser.png' alt="HiFiPix high-fidelity real-world super-resolution comparisons" width="100%" style="aspect-ratio: 2.50; object-fit: contain; background: #fff;"></div></div>
-<div class='paper-box-text' markdown="1">
-[HiFiPix: Bringing High-Fidelity Real-World Super-Resolution Back to Pixel Space](https://arxiv.org/abs/2610.35515)
-
-Wenjie Li\*, Du Chen\*, Hui Wang, Linlong Fan, Youwei Lv, Zeyi Chen, Zehan Chen, Jinwei Chen, Heng Guo, Zhanyu Ma, <strong>Qingnan Fan</strong>.
-
-<a href="https://arxiv.org/abs/2610.35515" target="_blank">arXiv</a>
-/
-<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=2cY2zwUAAAAJ&amp;sortby=pubdate&amp;citation_for_view=2cY2zwUAAAAJ:vV6vV6tmYwMC" target="_blank">Google Scholar</a>
-
-- HiFiPix moves real-world image super-resolution from VAE latent space to pixel-space diffusion, avoiding latent compression loss for ultra high-fidelity restoration.
-- A Cross-Scale Wavelet Discriminator and Mixup Contrastive Self-Distillation suppress patch boundary artifacts, and Selective LoRA Pruning keeps generative detail with minimal fidelity loss.
 </div>
 </div>
 
@@ -224,7 +224,7 @@ ChunPing Liu.
 </div>
 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TPAMI 2021 </div><img src='./QingnanFan_files/tpami21_thumbnail.gif'  alt="sym" width="375"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div style="width:100%"><div class="badge">TPAMI 2021 </div><img src='./QingnanFan_files/tpami21_thumbnail.gif' alt="Decoupled learning examples for parameterized image operators" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 [A General Decoupled Learning Framework for Parameterized Image Operators](./QingnanFan_files/tpami_2021.pdf)
 
