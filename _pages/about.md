@@ -224,7 +224,7 @@ ChunPing Liu.
 </div>
 
 
-<div class='paper-box'><div class='paper-box-image'><div style="width:78%;margin:0 auto"><div class="badge">TPAMI 2021 </div><img src='./QingnanFan_files/tpami21_thumbnail.gif' alt="Decoupled learning examples for parameterized image operators" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div style="width:100%"><div class="badge">TPAMI 2021 </div><img src='./QingnanFan_files/tpami21_thumbnail.gif' alt="Decoupled learning examples for parameterized image operators" width="100%" style="width:78%"></div></div>
 <div class='paper-box-text' markdown="1">
 [A General Decoupled Learning Framework for Parameterized Image Operators](./QingnanFan_files/tpami_2021.pdf)
 
