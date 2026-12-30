@@ -50,7 +50,9 @@ VIVO X300 series:
 
 ## 🧑‍🎨 Computational photography
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2026 </div><img src='./images/petal_thumbnail.png' alt="PETAL photographic style transfer: reference, content, and result" width="100%" style="aspect-ratio: 3.03; object-fit: contain; background: #fff;"></div></div>
+<link rel="stylesheet" href="assets/css/compare-slider.css">
+
+<div class='paper-box'><div class='paper-box-image'><div class="ba-card" data-ba><div class="badge">ECCV 2026 </div><div class="ba-stage" style="aspect-ratio: 1120 / 1400;"><img class="ba-before" src="./images/compare/petal_content.jpg" alt="Original content photograph of a couple on a black-sand beach"><img class="ba-after" src="./images/compare/petal_ours.jpg" alt="The same photograph after PETAL photographic style transfer"><span class="ba-label ba-label-left">Content</span><span class="ba-label ba-label-right">PETAL</span><div class="ba-divider" aria-hidden="true"><span class="ba-handle"></span></div><input class="ba-range" type="range" min="0" max="100" value="50" aria-label="Compare the content photo with the PETAL result"></div><div class="ba-ref"><span class="ba-ref-label">Style reference</span><img src="./images/compare/petal_reference.jpg" alt="Style reference photograph used by PETAL"></div></div></div>
 <div class='paper-box-text' markdown="1">
 [Enlightening Photographic Style Transfer with a Self-Supervised Photographic Embedding](https://link.springer.com/chapter/10.1007/978-3-032-37490-5_2)
 
@@ -67,7 +69,7 @@ Chengxuan Zhu\*, Jiacong Fang\*, Shuchen Weng, Youwei Lyu, Jiajun Tang, <strong>
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2026 </div><img src='./images/idprefer_thumbnail.png' alt="ID-PreFeR face restoration: degraded input and restored result" width="100%" style="aspect-ratio: 2.00; object-fit: contain; background: #fff;"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div class="ba-card" data-ba><div class="badge">ECCV 2026 </div><div class="ba-stage" style="aspect-ratio: 1 / 1;"><img class="ba-before" src="./images/compare/idprefer_input.webp" alt="Heavily degraded input photograph of a face"><img class="ba-after" src="./images/compare/idprefer_ours.webp" alt="The same photograph restored by ID-PreFeR"><span class="ba-label ba-label-left">Input</span><span class="ba-label ba-label-right">ID-PreFeR</span><div class="ba-divider" aria-hidden="true"><span class="ba-handle"></span></div><input class="ba-range" type="range" min="0" max="100" value="50" aria-label="Compare the degraded input with the ID-PreFeR restoration"></div><div class="ba-refs" aria-label="Reference photos used for restoration"><img class="is-hq" src="./images/compare/idprefer_ref_hq.webp" alt="Sharp reference photo"><img src="./images/compare/idprefer_ref_lq1.webp" alt="Degraded reference photo"><img src="./images/compare/idprefer_ref_lq2.webp" alt="Degraded reference photo"><img src="./images/compare/idprefer_ref_lq3.webp" alt="Degraded reference photo"><img src="./images/compare/idprefer_ref_lq4.webp" alt="Degraded reference photo"></div></div></div>
 <div class='paper-box-text' markdown="1">
 [ID-PreFeR: ID-Preserving Face Restoration with Mixed Data Quality](https://id-prefer.pages.dev/main_ECCV_26__ID_PreFeR.pdf)
 
@@ -736,6 +738,7 @@ Haisen Zhao, Yuan Wei,
   activate(0, false);
 })();
 </script>
+<script src="assets/js/compare-slider.js"></script>
 
 # 🎖 Honors and Awards       
 - *2022*, Tencent Outstanding Contributor
