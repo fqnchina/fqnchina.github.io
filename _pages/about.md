@@ -82,7 +82,7 @@ Chengxuan Zhu\*, Jiacong Fang\*, Shuchen Weng, Youwei Lyu, Jiajun Tang, <strong>
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2026 </div><img src='./images/compare/idprefer_side_by_side.webp' alt="Degraded input face beside the ID-PreFeR restoration" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2026 </div><img src='./images/compare/idprefer_side_by_side.webp' alt="Degraded input face beside the ID-PreFeR restoration, with one HQ and four LQ reference photos below" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 [ID-PreFeR: ID-Preserving Face Restoration with Mixed Data Quality](https://id-prefer.pages.dev/main_ECCV_26__ID_PreFeR.pdf)
 
