@@ -34,8 +34,8 @@ My research focus lies in computational photography and Embodied AI.  I have pub
 <ul class="transfer-list">
   <li><span class="transfer-device">vivo X500 series:</span>
     <ul>
-      <li>Reflection removal for museum photography</li>
-      <li>Museum Refined: restoring the original colors of cultural relics (Press: Xinhua News Agency <a href="https://weixin.qq.com/sph/AdIDSY9yVm" target="_blank">[1]</a> <a href="https://weixin.qq.com/sph/A1WlxGNu3W" target="_blank">[2]</a>)</li>
+      <li>Reflection removal for museum photography (Press: <a href="https://weixin.qq.com/sph/AdIDSY9yVm" target="_blank">Xinhua News Agency</a>)</li>
+      <li>Museum Refined: restoring the original colors of cultural relics (Press: <a href="https://weixin.qq.com/sph/A1WlxGNu3W" target="_blank">Xinhua News Agency</a>)</li>
     </ul>
   </li>
   <li><span class="transfer-device">vivo X300 series:</span>
