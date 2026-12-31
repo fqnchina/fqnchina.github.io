@@ -25,7 +25,7 @@ I was a Postdoctoral Researcher in Stanford University supervised by <a href="ht
 
 I obtained my PhD degree in the  <a href="http://www.cs.sdu.edu.cn/">Computer Science and Technology School</a> of <a href="http://www.sdu.edu.cn/">Shandong University</a> at 2019. I was supervised by <a href="http://www.cs.sdu.edu.cn/~baoquan/"> Prof. Baoquan Chen</a>.
 
-My research focus lies in computational photography and Embodied AI.  I have published 40+ papers <a href='https://scholar.google.com/citations?user=2cY2zwUAAAAJ&hl=en'><img loading="lazy" decoding="async" src="https://img.shields.io/endpoint?logo=Google%20Scholar&url=https%3A%2F%2Fraw.githubusercontent.com%2Ffqnchina%2Ffqnchina.github.io%2Fgoogle-scholar-stats%2Fgs_data_shieldsio.json%3Fv%3D20261028&labelColor=f6f6f6&color=00369f&style=flat&label=citations"></a> at the top international conferences such as SIGGRAPH, CVPR, ICCV, including 10+ oral papers.
+My research focus lies in computational photography and Embodied AI.  I have published 50+ papers <a href='https://scholar.google.com/citations?user=2cY2zwUAAAAJ&hl=en'><img loading="lazy" decoding="async" src="https://img.shields.io/endpoint?logo=Google%20Scholar&url=https%3A%2F%2Fraw.githubusercontent.com%2Ffqnchina%2Ffqnchina.github.io%2Fgoogle-scholar-stats%2Fgs_data_shieldsio.json%3Fv%3D20261028&labelColor=f6f6f6&color=00369f&style=flat&label=citations"></a> at the top international conferences such as SIGGRAPH, CVPR, ICCV, including 10+ oral papers.
 
 <p class="internship-note">👩‍🎓🧑‍🎓 <strong>Internship at vivo.</strong> If you are interested in the research internship on computational photography, 3DV and Embodied AI, feel free to drop me an email.</p>
 
@@ -73,7 +73,7 @@ Wenjie Li\*, Du Chen\*, Hui Wang, Linlong Fan, Youwei Lyu, Zeyi Chen, Zehan Chen
 
 <a href="https://arxiv.org/abs/2610.35515" target="_blank">arXiv</a>
 /
-<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=2cY2zwUAAAAJ&amp;sortby=pubdate&amp;citation_for_view=2cY2zwUAAAAJ:vV6vV6tmYwMC" target="_blank">Google Scholar</a>
+<a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=2cY2zwUAAAAJ&sortby=pubdate&citation_for_view=2cY2zwUAAAAJ:vV6vV6tmYwMC" target="_blank">Google Scholar</a>
 
 - HiFiPix moves real-world image super-resolution from VAE latent space to pixel-space diffusion, avoiding latent compression loss for ultra high-fidelity restoration.
 - A Cross-Scale Wavelet Discriminator and Mixup Contrastive Self-Distillation suppress patch boundary artifacts, and Selective LoRA Pruning keeps generative detail with minimal fidelity loss.
@@ -86,7 +86,7 @@ Wenjie Li\*, Du Chen\*, Hui Wang, Linlong Fan, Youwei Lyu, Zeyi Chen, Zehan Chen
 
 Chengxuan Zhu\*, Jiacong Fang\*, Shuchen Weng, Youwei Lyu, Jiajun Tang, <strong>Qingnan Fan</strong>, Chao Xu, Boxin Shi.
 
-<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=2cY2zwUAAAAJ&amp;sortby=pubdate&amp;citation_for_view=2cY2zwUAAAAJ:35N4QoGY0k4C" target="_blank">Google Scholar</a>
+<a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=2cY2zwUAAAAJ&sortby=pubdate&citation_for_view=2cY2zwUAAAAJ:35N4QoGY0k4C" target="_blank">Google Scholar</a>
 /
 <a href="https://github.com/jiacongfang/PETAL" target="_blank">code</a>
 /
@@ -103,7 +103,7 @@ Chengxuan Zhu\*, Jiacong Fang\*, Shuchen Weng, Youwei Lyu, Jiajun Tang, <strong>
 
 Chengxuan Zhu, Yuchen Hong, Qi Zhang, Bingtao Fu, Jinxiu Liang, Jinwei Chen, Huaqi Zhang, Chao Xu, Boxin Shi, <strong>Qingnan Fan</strong>.
 
-<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=2cY2zwUAAAAJ&amp;sortby=pubdate&amp;citation_for_view=2cY2zwUAAAAJ:NaGl4SEjCO4C" target="_blank">Google Scholar</a>
+<a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=2cY2zwUAAAAJ&sortby=pubdate&citation_for_view=2cY2zwUAAAAJ:NaGl4SEjCO4C" target="_blank">Google Scholar</a>
 /
 <a href="https://id-prefer.pages.dev/" target="_blank">project page</a>
 
@@ -351,7 +351,7 @@ Xiyu Zhang\*, Jingyu Zhuang\*, Hongjia Zhai, Zizheng Yan, Jinwei Chen, Guofeng Z
 /
 <a href="https://zju3dv.github.io/wildsplat/" target="_blank">project page</a>
 /
-<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=2cY2zwUAAAAJ&amp;sortby=pubdate&amp;citation_for_view=2cY2zwUAAAAJ:70eg2SAEIzsC" target="_blank">Google Scholar</a>
+<a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=2cY2zwUAAAAJ&sortby=pubdate&citation_for_view=2cY2zwUAAAAJ:70eg2SAEIzsC" target="_blank">Google Scholar</a>
 
 - WildSplat reconstructs a 3D Gaussian scene from sparse, unposed in-the-wild photos in a single forward pass.
 - A reference image controls the rendered appearance, so novel views stay consistent under changing illumination and weather.
@@ -370,7 +370,7 @@ Xingyilang Yin\*, Qi Zhang\*, Jiahao Chang, Ying Feng, <strong>Qingnan Fan</stro
 /
 <a href="https://github.com/GVCLab/GSFixer" target="_blank">codes</a>
 /
-<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=2cY2zwUAAAAJ&amp;sortby=pubdate&amp;citation_for_view=2cY2zwUAAAAJ:blknAaTinKkC" target="_blank">Google Scholar</a>
+<a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=2cY2zwUAAAAJ&sortby=pubdate&citation_for_view=2cY2zwUAAAAJ:blknAaTinKkC" target="_blank">Google Scholar</a>
 
 - GSFixer restores artifact novel views from sparse-view 3D Gaussian Splatting with a reference-guided video diffusion model.
 - Reference views supply 2D semantic and 3D geometric cues, and the fixed frames are distilled back into the 3DGS scene.
